@@ -1,0 +1,3 @@
+- insert:
+    - id: prompt-studio
+      name: '@local/dsh-plugin-prompt-studio'
