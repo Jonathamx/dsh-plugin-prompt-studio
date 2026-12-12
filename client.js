@@ -30,7 +30,7 @@ window.__ModuleLoader__.load({
           { key: 'focus', label: '本期主线', hint: '这段时间最主要的一件或两件事，以及它现在的状态', required: true, placeholder: '例：会员体系改版上线，目前 3 个已知问题待解' },
           { key: 'numbers', label: '关键数字', hint: '能说明成果的数据，要具体、可核对；没有就留空', required: false, placeholder: '例：上线门店 1200 家，日均访问 8.6 万，转化 +12%' },
           { key: 'problems', label: '遇到的问题', hint: '卡住的地方、风险和它影响的范围', required: true, placeholder: '例：老会员迁移时积分对不上，影响约 3000 人' },
-          { key: 'next', label: '下一步计划', hint: '接下来要做什么、谁做、什么时候有结果', required: false, placeholder: '例：下周三前完成积分补差，负责人赵严' },
+          { key: 'next', label: '下一步计划', hint: '接下来要做什么、谁做、什么时候有结果', required: false, placeholder: '例：下周三前完成积分补差，负责人 张三' },
         ],
       },
       {
